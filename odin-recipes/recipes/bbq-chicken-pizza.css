@@ -1,0 +1,114 @@
+/* ======================== MINIMAL MODERN RESET ======================== */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+/* Remove default list styles */
+ul,
+ol{
+    list-style: none;
+    padding: 0;
+}
+
+/* Media defaults */
+img,
+picture,
+video,
+canvas,
+svg{
+    display: block;
+    max-width: 100%;
+}
+
+/* Form elements inherit font */
+input,
+button,
+textarea,
+select{
+    font: inherit;
+}
+
+/*Root need to add*/
+
+html:focus-within {
+    scroll-behavior: smooth;
+}
+
+/* ======================== REUSABLE CLASS ======================== */
+
+/* ======================== MARGIN TOP ======================== */
+.mt-xs {margin-top: 4px;}   
+.mt-sm {margin-top: 8px;}
+.mt-md {margin-top: 16px;}   
+.mt-lg {margin-top: 24px;}    
+
+/* ======================== MARGIN BUTTON ======================== */
+.mb-xs {margin-bottom: 4px;}   
+.mb-sm {margin-bottom: 8px;}
+.mb-md {margin-bottom: 16px;}   
+.mb-lg {margin-bottom: 24px;} 
+
+/* ======================== PADDING ======================== */
+.p-xs{padding: 4px;}
+.p-sm{padding: 8px;}
+.p-md{padding: 16px;}
+.p-lg{padding: 24px;}
+
+/* ======================== TEXT ALIGN ======================== */
+.text-left{text-align: left;}
+.text-center{text-align: center;}
+.text-right{text-align: right;}
+
+/* ======================== DISPLAY ======================== */
+.flex{display: flex;}
+.flex-center { justify-content: center; }
+
+body{
+    background-color: rgb(216, 227, 230);
+}
+
+/* UPPER SIDE HOME BUTTON */
+.home-button{
+    display: block;
+    background-color: rgb(170, 193, 197);
+    padding: 10px;
+    border-radius: 5px;
+    width: 120px;
+    text-decoration: none;
+    color: black;
+    margin: 20px;
+    text-align: center;
+    font-size: 20px;
+    transition: background-color 0.5s ease-in-out;
+} 
+.home-button:hover{
+    background-color: rgb(156, 177, 180);
+}
+
+/* ======================== FAVORITE FOOD CSS ======================== */
+
+/* FOOD IMAGE */
+.favorite-food img{
+    margin: 0 auto;
+    height: 70vh;
+    border-radius: 5px;
+    box-shadow: 2px 2px 10px rgb(29, 29, 29);
+}
+
+/* FOOD CONTENT */
+.content{
+    padding: 10px 50px 20px 50px;
+}
+
+/* CONTENT INGREDIENTS AND STEPS */
+.content ul, ol{
+    font-size: 18px;
+}
+
+.content ol{
+    list-style: decimal;
+    list-style-position: inside;
+}
